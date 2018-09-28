@@ -19,7 +19,7 @@ I promise, this isn't madness.
 ### Creating the Background
 
 1. Send your new group of lots and numbers to the back. At this point, you may need to clear some styling from the original map. If the lots have heavy outlines, turn them off. Everything else should be okay.
-1. Export your cleaned up vector file to a 300dpi JPG named "number_background.jpg". Note, your new group of lots won't be showing up at all right now. Reprocess the JPG with an image optimizer (I prefer RIOT) and size it down to 1600x900px with a quality around 98%.
+1. Export your cleaned up vector file to a 300dpi JPG named "number_background.jpg"; check the "Use Artboards" box. Note, your new group of lots won't be showing up at all right now. Reprocess the JPG with an image optimizer (I prefer RIOT) and size it down to 1600x900px with a quality around 98%.
 
 ### Combining Your Work
 

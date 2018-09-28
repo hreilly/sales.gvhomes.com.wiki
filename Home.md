@@ -1,1 +1,1 @@
-# Welcome to the Granville Sales Center Wiki!
+## Welcome to the Granville Sales Center Wiki!

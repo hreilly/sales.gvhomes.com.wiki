@@ -2,7 +2,7 @@
 
 This site is designed to require zero interaction with code on a regular basis. By using a network of ACF relationships and queries, all display relationships should be handled automatically when provided with the necessary information.
 
-## To add a new sales center:
+## To add a new Sales Center:
 
 Eventually, there will be more sales centers, or one will need to be removed, which would follow the same process. To minimize screen clutter and avoid potential issues from day-to-day edits, two post types that only serve a relational purpose have been hidden from the admin menu. They require no updates and pull information directly from other post types.
 

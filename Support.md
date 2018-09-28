@@ -2,6 +2,12 @@
 
 This site is designed to require zero interaction with code on a regular basis. By using a network of ACF relationships and queries, all display relationships should be handled automatically when provided with the necessary information.
 
+## General
+
+* Large images should be kept in a 16:9 ratio for proper sizing.
+* Background thumbnails for Plans and Tracts should be 500x500px. See the included PSD template for background color, mask, and opacity settings.
+* Community and Tract logos should have a width of 500px.
+
 ## To add a new Sales Center:
 
 Eventually, there will be more sales centers, or one will need to be removed, which would follow the same process. To minimize screen clutter and avoid potential issues from day-to-day edits, two post types that only serve a relational purpose have been hidden from the admin menu. They require no updates and pull information directly from other post types.
@@ -17,7 +23,7 @@ Eventually, there will be more sales centers, or one will need to be removed, wh
 ## Master Slider “Happiness Walls”
 
 ### Adding images to an existing slider:
-* Size images to 1600x900 with a black background (if necessary). 
+* Size images to 1600x900px with a black background (if necessary). 
 * Run them through an optimizer with a target range of 85-95% quality and a medium chroma subsampling since they will generally be displayed on televisions.
 * Individual slides should be set to 6s and have their titles removed from the “Misc” tab so they don’t show on mouse hover.
 
@@ -29,7 +35,7 @@ Eventually, there will be more sales centers, or one will need to be removed, wh
 * This is one of the few places you’ll set an actual link. Since these are all individually customized, use the community link that you wish to return to.
 
 ## Adding a New Floorplan
-* Getting floorplans to show up in all relevant locations takes two steps.
+Getting floorplans to show up in all relevant locations takes two steps:
 1. When you are adding the floorplan, select the relevant parent communities in the "Available at:" filter. This will ensure that it shows up in each applicable "Plans" overview page filter.
 2. To manage availability at each individual tract, you need to select the plan from the "Available Plans:" filter on each unique tract page.
 This makes it easy to have plans show up in a community even if they aren't currently available in a specific tract and vice versa.

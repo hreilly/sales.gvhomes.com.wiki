@@ -4,7 +4,7 @@ This site is designed to require zero interaction with code on a regular basis. 
 
 ## General
 
-* Large images should be kept in a 16:9 ratio for proper sizing.
+* Large images and SVG maps should be kept in a 16:9 ratio for proper sizing.
 * Background thumbnails for Plans and Tracts should be 500x500px. See the included PSD template for background color, mask, and opacity settings.
 * Community and Tract logos should have a width of 500px.
 
@@ -37,7 +37,7 @@ Eventually, there will be more sales centers, or one will need to be removed, wh
 ## Adding a New Floorplan
 Getting floorplans to show up in all relevant locations takes two steps:
 1. When you are adding the floorplan, select the relevant parent communities in the "Available at:" filter. This will ensure that it shows up in each applicable "Plans" overview page filter.
-2. To manage availability at each individual tract, you need to select the plan from the "Available Plans:" filter on each unique tract page.
+1. To manage availability at each individual tract, you need to select the plan from the "Available Plans:" filter on each unique tract page.
 This makes it easy to have plans show up in a community even if they aren't currently available in a specific tract and vice versa.
 
 ## Adding a New Tract/Editing an Existing Tract
@@ -45,3 +45,6 @@ This makes it easy to have plans show up in a community even if they aren't curr
 * Tracts can be added without any map data. Be sure to at least add a link to the interactive map if it is available.
 * Available floorplans are displayed in the order they are added to the relationship array.
 
+## Minimizing the Madness: SVG Maps
+SVG maps are an awesome resource that allows devs to edit elements without having to re-export every time there's a minor change. This is very relevant here, because lot statuses change regularly. However, our complex tract maps export to several hundred unnamed layers if they aren't processed beforehand. The following method takes a little more prep time but saves a lot of hassle down the line.
+1. 

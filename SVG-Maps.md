@@ -5,6 +5,8 @@ When all is said and done, you'll end up with two AI files, one JPG, and one SVG
 
 I promise, this isn't madness.
 
+<hr>
+
 ### The First Map File
 
 1. Use the included template or create a 1600x900px canvas.

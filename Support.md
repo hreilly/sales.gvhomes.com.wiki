@@ -28,6 +28,12 @@ Eventually, there will be more sales centers, or one will need to be removed, wh
 * Add an overlay using a button layer with text and background set to rgba(0,0,0,0) and 100vw x 100vh sizing. This eliminates the need to link on every single slide and instead will resolve all click interactions back to the community page. While you may lose some interaction on larger screens with this method, it is the most straightforward (may be a candidate for improvement).
 * This is one of the few places you’ll set an actual link. Since these are all individually customized, use the community link that you wish to return to.
 
+## Adding a New Floorplan
+* Getting floorplans to show up in all relevant locations takes two steps.
+1. When you are adding the floorplan, select the relevant parent communities in the "Available at:" filter. This will ensure that it shows up in each applicable "Plans" overview page filter.
+2. To manage availability at each individual tract, you need to select the plan from the "Available Plans:" filter on each unique tract page.
+This makes it easy to have plans show up in a community even if they aren't currently available in a specific tract and vice versa.
+
 ## Adding a New Tract/Editing an Existing Tract
 * Maps follow a simple logic flow of SVG > JPG > echo string. If no SVG data is available, you can add a JPG image of the map instead. Otherwise, the template will echo an N/A string.
 * Tracts can be added without any map data. Be sure to at least add a link to the interactive map if it is available.

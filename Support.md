@@ -60,3 +60,4 @@ SVG maps are an awesome resource that allows devs to edit elements without havin
 1. Outline all the text on the lot number and make sure they all have the same fill color. There's no reason to update the lot number color when its status changes. You may also need to make some placement adjustments, just to keep things clean and lined up.
 1. Select the lots and ungroup them. Now they are ungrouped but all on the same layer. Target this layer and from the layers panel menu, select "Release to Layers (Sequence)". Every lot and number should now be on it's own layer.
 1. Now the longest but simplest step: rename every lot layer to the actual lot number. So "Layer214" becomes "Lot32". There's no need to rename the numbers, you won't be doing anything with them in the future.
+1. Save this file as number_composite.ai. 
